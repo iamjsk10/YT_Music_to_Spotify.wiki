@@ -21,7 +21,8 @@
 
 ### Demo
 ### Selected playlist for Demo:
-<img width="884" alt="Screenshot 2024-05-07 at 11 08 02 PM" src="https://github.com/iamjsk10/YT_Music-to-Spotify/assets/98348336/f08a577b-b13b-449a-806c-e95027b6b83a">
+<img width="1174" alt="Screenshot 2024-05-07 at 10 00 51 PM" src="https://github.com/iamjsk10/YT_Music-to-Spotify/assets/98348336/5124eb48-3716-40db-a931-f435ca13beba">
+
 
 ### Newly Created Playlist in spotify:
 <img width="884" alt="Screenshot 2024-05-07 at 11 08 02 PM" src="https://github.com/iamjsk10/YT_Music-to-Spotify/assets/98348336/419a4476-b5e0-47a3-a1a9-8c16b2551355">
