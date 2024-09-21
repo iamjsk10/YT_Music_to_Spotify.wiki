@@ -25,7 +25,7 @@
 
 
 ### Newly Created Playlist in spotify:
-Successfully added 120 songs
+**Successfully added 120 songs**
 <img width="884" alt="Screenshot 2024-05-07 at 11 08 02 PM" src="https://github.com/iamjsk10/YT_Music-to-Spotify/assets/98348336/419a4476-b5e0-47a3-a1a9-8c16b2551355">
 
 
